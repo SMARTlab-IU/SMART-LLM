@@ -106,7 +106,7 @@ if __name__ == "__main__":
     for robots_list in robots_test_tasks:
         task_robots = []
         for i, r_id in enumerate(robots_list):
-            rob = robots.robots [r_id-1]
+            rob = robots.robots[r_id-1].copy()
             # rename the robot
             rob['name'] = 'robot' + str(i+1)
             task_robots.append(rob)
