@@ -1,4 +1,4 @@
-# **SMART-LLM: Smart Multi-Agent Robot Task Planning using Large Language Models**
+# **COGNITIVE-ROBO: Cognitive Multi-Agent Robot Task Planning using Large Language Models**
 
 Shyam Sundar Kannan, Vishnunandan L. N. Venkatesh, and Byung-Cheol Min. 
 
